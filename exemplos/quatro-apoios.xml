@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<report>
+  <summary_of_joint_support_reactions_for_all_load_cases>
+    <load_case>Vento A</load_case>
+    <joint_label>AP-03</joint_label>
+    <long_force>29.41995</long_force>
+    <tran_force>0</tran_force>
+    <vert_force>29.41995</vert_force>
+  </summary_of_joint_support_reactions_for_all_load_cases>
+  <summary_of_joint_support_reactions_for_all_load_cases>
+    <load_case>Vento A</load_case>
+    <joint_label>AP-01</joint_label>
+    <long_force>9.80665</long_force>
+    <tran_force>-19.6133</tran_force>
+    <vert_force>9.80665</vert_force>
+  </summary_of_joint_support_reactions_for_all_load_cases>
+  <summary_of_joint_support_reactions_for_all_load_cases>
+    <load_case>Vento A</load_case>
+    <joint_label>AP-04</joint_label>
+    <long_force>0</long_force>
+    <tran_force>-39.2266</tran_force>
+    <vert_force>39.2266</vert_force>
+  </summary_of_joint_support_reactions_for_all_load_cases>
+  <summary_of_joint_support_reactions_for_all_load_cases>
+    <load_case>Vento A</load_case>
+    <joint_label>AP-02</joint_label>
+    <long_force>-19.6133</long_force>
+    <tran_force>9.80665</tran_force>
+    <vert_force>-19.6133</vert_force>
+  </summary_of_joint_support_reactions_for_all_load_cases>
+</report>
